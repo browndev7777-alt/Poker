@@ -217,3 +217,6 @@ hands_for_validator/poker_hands_from_rar.json
 
 # Local Weights & Biases runs/artifacts
 wandb/
+
+# Per-clone state for scripts/admin/upstream_sync_check.sh
+.last_upstream_sync
